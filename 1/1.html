@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudoclases CSS - Catálogo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+
+    <main class="container-fluid px-0">
+        <div class="row g-0">
+
+            <!-- 1. INTERACCIÓN -->
+            <div id="interaccion" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Interacción</h2>
+            </div>
+
+            <article id="pseudo-active" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:active</code></h3>
+                <button type="button" class="boton-activo">Mantén presionado</button>
+                <p class="nota">Se aplica mientras el botón está siendo presionado.</p>
+            </article>
+
+            <article id="pseudo-focus" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:focus</code></h3>
+                <input type="text" class="campo" placeholder="Haz clic o tabula aquí">
+                <p class="nota">Se activa cuando el campo recibe el foco.</p>
+            </article>
+
+            <article id="pseudo-hover" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:hover</code></h3>
+                <div class="caja-hover">Pasa el cursor por encima</div>
+                <p class="nota">Cambia borde y fondo al situar el puntero encima.</p>
+            </article>
+
+            <!-- 2. FORMULARIOS -->
+            <div id="formularios" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Formularios</h2>
+            </div>
+
+            <article id="pseudo-checked" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:checked</code></h3>
+                <label class="opcion">
+                    <input type="checkbox" checked>
+                    <span>Opción marcada</span>
+                </label>
+                <label class="opcion">
+                    <input type="checkbox">
+                    <span>Opción sin marcar</span>
+                </label>
+                <p class="nota">Estiliza el texto cuando el control está marcado.</p>
+            </article>
+
+            <article id="pseudo-default" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:default</code></h3>
+                <label class="opcion">
+                    <input type="radio" name="plan" checked>
+                    <span>Opción predeterminada</span>
+                </label>
+                <label class="opcion">
+                    <input type="radio" name="plan">
+                    <span>Otra opción</span>
+                </label>
+                <p class="nota">Coincide con el control marcado inicialmente.</p>
+            </article>
+
+            <article id="pseudo-indeterminate" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:indeterminate</code></h3>
+                <label class="opcion">
+                    <input type="checkbox" id="check-indeterminado">
+                    <span>Estado indeterminado</span>
+                </label>
+                <p class="nota">Se asigna vía JavaScript con <code>indeterminate = true</code>.</p>
+            </article>
+
+            <article id="pseudo-disabled" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:disabled</code></h3>
+                <input type="text" class="campo" value="Campo deshabilitado" disabled>
+                <p class="nota">Selecciona controles con el atributo <code>disabled</code>.</p>
+            </article>
+
+            <article id="pseudo-enabled" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:enabled</code></h3>
+                <input type="text" class="campo" value="Campo habilitado">
+                <p class="nota">Selecciona controles que no están deshabilitados.</p>
+            </article>
+
+            <article id="pseudo-in-range" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:in-range</code></h3>
+                <input type="number" class="campo-numero" min="1" max="10" value="5">
+                <p class="nota">Rango 1–10. Verde mientras esté dentro del rango.</p>
+            </article>
+
+            <article id="pseudo-out-of-range" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:out-of-range</code></h3>
+                <input type="number" class="campo-numero" min="1" max="10" value="15">
+                <p class="nota">Rango 1–10. Rojo cuando sale del rango permitido.</p>
+            </article>
+
+            <article id="pseudo-valid" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:valid</code></h3>
+                <input type="email" class="campo" value="usuario@ejemplo.com" required>
+                <p class="nota">Se aplica cuando cumple la validación del tipo.</p>
+            </article>
+
+            <article id="pseudo-invalid" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:invalid</code></h3>
+                <input type="email" class="campo" value="correo-no-valido" required>
+                <p class="nota">Se aplica cuando no cumple el formato esperado.</p>
+            </article>
+
+            <article id="pseudo-optional" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:optional</code></h3>
+                <input type="text" class="campo" placeholder="Campo opcional">
+                <p class="nota">Coincide con campos sin el atributo <code>required</code>.</p>
+            </article>
+
+            <article id="pseudo-required" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:required</code></h3>
+                <input type="text" class="campo" placeholder="Campo obligatorio" required>
+                <p class="nota">Destaca campos con el atributo <code>required</code>.</p>
+            </article>
+
+            <article id="pseudo-read-only" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:read-only</code></h3>
+                <input type="text" class="campo" value="Solo lectura" readonly>
+                <p class="nota">Aplica a elementos con <code>readonly</code>.</p>
+            </article>
+
+            <article id="pseudo-read-write" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:read-write</code></h3>
+                <input type="text" class="campo" value="Texto editable">
+                <p class="nota">Aplica a controles cuyo contenido puede editarse.</p>
+            </article>
+
+            <!-- 3. ESTRUCTURALES -->
+            <div id="estructurales" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Estructurales</h2>
+            </div>
+
+            <article id="pseudo-first-child" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:first-child</code></h3>
+                <ul class="lista">
+                    <li>Elemento 1 (seleccionado)</li>
+                    <li>Elemento 2</li>
+                    <li>Elemento 3</li>
+                </ul>
+                <p class="nota">Selecciona el primer hijo dentro de su padre.</p>
+            </article>
+
+            <article id="pseudo-last-child" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:last-child</code></h3>
+                <ul class="lista">
+                    <li>Elemento 1</li>
+                    <li>Elemento 2</li>
+                    <li>Elemento 3 (seleccionado)</li>
+                </ul>
+                <p class="nota">Selecciona el último hijo dentro de su padre.</p>
+            </article>
+
+            <article id="pseudo-nth-child" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:nth-child(2n)</code></h3>
+                <ul class="lista">
+                    <li>Elemento 1</li>
+                    <li>Elemento 2 (par)</li>
+                    <li>Elemento 3</li>
+                    <li>Elemento 4 (par)</li>
+                </ul>
+                <p class="nota">Selecciona los hijos en posiciones pares.</p>
+            </article>
+
+            <article id="pseudo-nth-last-child" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:nth-last-child(2)</code></h3>
+                <ul class="lista">
+                    <li>Elemento 1</li>
+                    <li>Elemento 2 (penúltimo)</li>
+                    <li>Elemento 3</li>
+                </ul>
+                <p class="nota">Cuenta desde el último hijo hacia atrás.</p>
+            </article>
+
+            <article id="pseudo-only-child" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:only-child</code></h3>
+                <div class="fila">
+                    <div class="familia">
+                        <p>Hijo único</p>
+                    </div>
+                    <div class="familia">
+                        <p>Hermano 1</p>
+                        <p>Hermano 2</p>
+                    </div>
+                </div>
+                <p class="nota">Coincide cuando el padre no tiene otros hijos.</p>
+            </article>
+
+            <article id="pseudo-first-of-type" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:first-of-type</code></h3>
+                <div class="grupo-mixto">
+                    <span>Span inicial</span>
+                    <p>Primer &lt;p&gt; del grupo</p>
+                    <p>Segundo &lt;p&gt; del grupo</p>
+                </div>
+                <p class="nota">Primer elemento de su etiqueta entre hermanos.</p>
+            </article>
+
+            <article id="pseudo-last-of-type" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:last-of-type</code></h3>
+                <div class="grupo-mixto">
+                    <p>Primer &lt;p&gt; del grupo</p>
+                    <p>Último &lt;p&gt; del grupo</p>
+                    <span>Span final</span>
+                </div>
+                <p class="nota">Último elemento de su etiqueta entre hermanos.</p>
+            </article>
+
+            <article id="pseudo-nth-of-type" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:nth-of-type(odd)</code></h3>
+                <ul class="lista">
+                    <li>Elemento 1 (impar)</li>
+                    <li>Elemento 2</li>
+                    <li>Elemento 3 (impar)</li>
+                </ul>
+                <p class="nota">Elementos del mismo tipo en posiciones impares.</p>
+            </article>
+
+            <article id="pseudo-nth-last-of-type" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:nth-last-of-type(2)</code></h3>
+                <div class="grupo-mixto">
+                    <p>Primer &lt;p&gt;</p>
+                    <p>Penúltimo &lt;p&gt; (seleccionado)</p>
+                    <p>Último &lt;p&gt;</p>
+                    <span>Span final</span>
+                </div>
+                <p class="nota">Cuenta hacia atrás filtrando por tipo.</p>
+            </article>
+
+            <article id="pseudo-only-of-type" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:only-of-type</code></h3>
+                <div class="grupo-mixto">
+                    <p>Párrafo 1</p>
+                    <span>Único &lt;span&gt; aquí</span>
+                    <p>Párrafo 2</p>
+                </div>
+                <p class="nota">Sin otro hermano con la misma etiqueta.</p>
+            </article>
+
+            <article id="pseudo-empty" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:empty</code></h3>
+                <div class="fila">
+                    <div class="caja-vacia"></div>
+                    <div class="caja-vacia">Con texto</div>
+                </div>
+                <p class="nota">La caja sin hijos ni texto recibe borde y fondo.</p>
+            </article>
+
+            <!-- 4. NAVEGACIÓN -->
+            <div id="navegacion" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Navegación</h2>
+            </div>
+
+            <article id="pseudo-link" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:link</code></h3>
+                <a href="#ejemplo-no-visitado">Enlace sin visitar</a>
+                <p class="nota">Aplica a enlaces <code>&lt;a href&gt;</code> no visitados.</p>
+            </article>
+
+            <article id="pseudo-visited" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:visited</code></h3>
+                <a href="#navegacion">Enlace visitado (haz clic y recarga)</a>
+                <p class="nota">Cambia a morado si el destino está en el historial.</p>
+            </article>
+
+            <article id="pseudo-target" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:target</code></h3>
+                <div class="fila">
+                    <a href="#objetivo-a">Activar A</a>
+                    <a href="#objetivo-b">Activar B</a>
+                </div>
+                <div class="fila">
+                    <div id="objetivo-a" class="caja-objetivo">Objetivo A</div>
+                    <div id="objetivo-b" class="caja-objetivo">Objetivo B</div>
+                </div>
+                <p class="nota">Resalta el bloque cuyo <code>id</code> coincide con la URL.</p>
+            </article>
+
+            <!-- 5. DOCUMENTO Y ENTORNO -->
+            <div id="documento-entorno" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Documento y entorno</h2>
+            </div>
+
+            <article id="pseudo-root" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:root</code></h3>
+                <div class="caja-root">Color desde <code>--color-raiz</code></div>
+                <p class="nota">Elemento raíz donde se definen variables globales.</p>
+            </article>
+
+            <article id="pseudo-scope" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:scope</code></h3>
+                <button type="button" id="boton-scope" class="boton">Aplicar :scope &gt; li</button>
+                <ul class="lista" id="lista-scope">
+                    <li>Hijo directo 1</li>
+                    <li>Hijo directo 2
+                        <ul>
+                            <li>Sub-elemento (no directo)</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p class="nota">Limita la búsqueda al elemento de referencia actual.</p>
+            </article>
+
+            <article id="pseudo-dir" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:dir()</code></h3>
+                <p class="texto-dir" dir="ltr">Texto izquierda a derecha (ltr)</p>
+                <p class="texto-dir" dir="rtl">نص من اليمين إلى اليسار (rtl)</p>
+                <p class="nota">Detecta la direccionalidad calculada del texto.</p>
+            </article>
+
+            <article id="pseudo-lang" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:lang()</code></h3>
+                <p class="texto-lang" lang="es">Párrafo en español (lang="es")</p>
+                <p class="texto-lang" lang="en">Paragraph in English (lang="en")</p>
+                <p class="nota">Estiliza elementos según su atributo de idioma.</p>
+            </article>
+
+            <article id="pseudo-fullscreen" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>:fullscreen</code></h3>
+                <div id="caja-pantalla" class="caja-pantalla">
+                    <p>Caja de prueba de pantalla completa</p>
+                    <button type="button" id="boton-pantalla" class="boton">Alternar pantalla completa</button>
+                </div>
+                <p class="nota">Se activa cuando ocupa toda la pantalla.</p>
+            </article>
+
+            <article id="pseudo-page-first" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-clara">
+                <h3 class="titulo-pseudo"><code>@page :first</code></h3>
+                <code>@page :first { margin-top: 2cm; }</code>
+                <p class="nota">Márgenes especiales en la primera página impresa.</p>
+            </article>
+
+            <article id="pseudo-page-left" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>@page :left</code></h3>
+                <code>@page :left { margin-left: 2cm; }</code>
+                <p class="nota">Formato para las páginas pares/izquierdas al imprimir.</p>
+            </article>
+
+            <article id="pseudo-page-right" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>@page :right</code></h3>
+                <code>@page :right { margin-right: 2cm; }</code>
+                <p class="nota">Formato para las páginas impares/derechas al imprimir.</p>
+            </article>
+
+            <!-- 6. SELECTORES LÓGICOS -->
+            <div id="selectores-logicos" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-titulo">
+                <h2>Selectores lógicos</h2>
+            </div>
+
+            <article id="pseudo-not" class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 alto caja-morada">
+                <h3 class="titulo-pseudo"><code>:not()</code></h3>
+                <ul class="lista">
+                    <li>Elemento incluido A</li>
+                    <li class="excluido">Elemento excluido (.excluido)</li>
+                    <li>Elemento incluido B</li>
+                </ul>
+                <p class="nota">Selecciona todos los <code>&lt;li&gt;</code> excepto <code>.excluido</code>.</p>
+            </article>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+        const checkIndeterminado = document.getElementById('check-indeterminado');
+        if (checkIndeterminado) {
+            checkIndeterminado.indeterminate = true;
+        }
+
+        const cajaPantalla = document.getElementById('caja-pantalla');
+        const botonPantalla = document.getElementById('boton-pantalla');
+        if (cajaPantalla && botonPantalla) {
+            botonPantalla.addEventListener('click', () => {
+                if (document.fullscreenElement) {
+                    document.exitFullscreen();
+                } else if (cajaPantalla.requestFullscreen) {
+                    cajaPantalla.requestFullscreen();
+                }
+            });
+        }
+
+        const botonScope = document.getElementById('boton-scope');
+        const listaScope = document.getElementById('lista-scope');
+        if (botonScope && listaScope) {
+            botonScope.addEventListener('click', () => {
+                listaScope.querySelectorAll(':scope > li').forEach((item) => {
+                    item.classList.toggle('resaltado');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
